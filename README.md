@@ -6,7 +6,7 @@ Open index.html in any modern browser to view the site locally.
 
 ✨ Features
 Design
-Elegant deep rose & gold color palette
+Elegant deep rose & gold color palette 
 Cormorant Garamond serif + Jost sans-serif typography pairing
 Fully responsive across all screen sizes (360px → 1440px+)
 Smooth scroll-triggered fade-in animations throughout
