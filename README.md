@@ -1,4 +1,4 @@
-💍 Eternally Yours — Wedding Planner
+💍 Elegance & CO.— Wedding Planner
 A beautifully crafted, fully responsive wedding planner website built with pure HTML, CSS, and vanilla JavaScript. No frameworks, no dependencies — just clean, elegant code.
 
 🌐 Live Preview
