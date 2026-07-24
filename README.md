@@ -68,7 +68,7 @@ ________________________________________________________________________________
 🚀 Getting Started
 
 Clone the repository:
-git clone https://github.com/MaryamKhan15/Eternally_Yours-Wedding-planner.git
+git clone https://github.com/MaryamKhan15/Elegance-Co_Wedding-planner.git
 Open the folder:
 cd Eternally_Yours-Wedding-planner
 Open index.html in your browser — no build step required.
